@@ -1,0 +1,8 @@
+.card{
+    background-color: gray;
+    border: 2px dark black;
+    width: 20vw;
+    height: 300px;
+    /* margin: 20px;
+    padding: 20px; */
+}
